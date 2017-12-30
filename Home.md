@@ -4,7 +4,7 @@ Welcome to the MyScheduler wiki!
 
 1. [仕様](https://github.com/masjinno/MyScheduler/wiki/Spec)
 
-   1. 要求
+   1. [要求](https://github.com/masjinno/MyScheduler/wiki/Required-Specifications)
 
    1. 機能
 
