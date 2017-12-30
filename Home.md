@@ -2,7 +2,7 @@ Welcome to the MyScheduler wiki!
 
 # 目次
 
-1. 仕様
+1. [仕様](https://github.com/masjinno/MyScheduler/wiki/Spec)
 
    1. 要求
 
